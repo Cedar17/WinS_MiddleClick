@@ -1,6 +1,6 @@
 # WinS_MiddleClick
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white) ![Architecture](https://img.shields.io/badge/arch-x64%20%7C%20ARM64-blue?style=flat-square) [![Build](https://github.com/Cedar17/WinS_MiddleClick/actions/workflows/build.yml/badge.svg)](https://github.com/Cedar17/WinS_MiddleClick/actions/workflows/build.yml) ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white) ![Architecture](https://img.shields.io/badge/arch-x64%20%7C%20ARM64-blue?style=flat-square) [![Build](https://github.com/Cedar17/WinS_MiddleClick/actions/workflows/build.yml/badge.svg)](https://github.com/Cedar17/WinS_MiddleClick/actions/workflows/build.yml) ![License](https://img.shields.io/badge/license-MITNC--1.0-green?style=flat-square)
 
 Version: **1.0**
 
@@ -113,4 +113,4 @@ GitHub Actions builds both x64 and ARM64 on every push and pull request. Pushing
 
 ## License
 
-MIT.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
